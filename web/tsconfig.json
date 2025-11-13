@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "module": "none",
+    "outFile": "viewer.js",
+    "strict": true
+  },
+  "include": ["viewer.ts"]
+}

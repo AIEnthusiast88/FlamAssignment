@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <title>Flam - Processed Frame Viewer (Option B)</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        #frame { max-width: 90%; border: 1px solid #ccc; }
+        #controls { margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Flam Processed Frame Viewer</h1>
+    <img id="frame" src="./sample_frame.png" alt="processed frame"/>
+    <div id="stats">Resolution: 1x1 | FPS: ~12</div>
+
+    <div id="controls">
+        <button id="toggle">Toggle Mode</button>
+        <select id="effect">
+            <option value="0">Normal</option>
+            <option value="1">Grayscale</option>
+            <option value="2">Invert</option>
+        </select>
+    </div>
+
+    <script src="viewer.js"></script>
+</body>
+</html>
